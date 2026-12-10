@@ -1,0 +1,6 @@
+{
+  "name": "StrikeZone",
+  "description": "Mobile-first 3D Arena Shooter with Three.js, PeerJS multiplayer, AI bots, shrinking safe zone, and PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

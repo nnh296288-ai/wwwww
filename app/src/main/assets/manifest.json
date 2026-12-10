@@ -1,0 +1,26 @@
+{
+  "name": "سترايك زون — StrikeZone FPS",
+  "short_name": "سترايك زون",
+  "description": "لعبة تصويب منظور الشخص الأول ثلاثية الأبعاد للأجهزة المحمولة مع دعم اللعب المحلي عبر رمز الغرفة والبوتات.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "theme_color": "#070B14",
+  "background_color": "#070B14",
+  "categories": ["games", "action"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
